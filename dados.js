@@ -16,7 +16,7 @@ const IG = (perfil, tipo, codigo) => `https://www.instagram.com/${perfil}/${tipo
 const KB = (tipo, codigo) => IG("kbcomunicacao", tipo, codigo);
 
 window.PORTFOLIO = {
-  atualizado: "2026-11-01",
+  atualizado: "2026-11-21",
 
   pessoa: {
     nome: "Isabel Abreu",
@@ -32,7 +32,7 @@ window.PORTFOLIO = {
     numeros: [
       { valor: "+150", rotulo: "famílias atendidas" },
       { valor: "+10", rotulo: "anos em gestão financeira" },
-      { valor: "+30", rotulo: "participações na imprensa em 2026" },
+      { valor: "+35", rotulo: "participações na imprensa em 2026" },
     ],
     contato: {
       whatsapp: "(21) 97023-7479",
@@ -99,6 +99,8 @@ window.PORTFOLIO = {
   },
 
   tv: [
+    { veiculo: "TV Globo · TV Rio Sul", titulo: "Cuidados para planejar viagens", data: "2026-11-16", link: KB("reel", "Df0C4bKKiin"), imagem: "imagens/ig-Df0C4bKKiin.jpg" },
+    { veiculo: "Band RJ", titulo: "Reajuste das mensalidades das escolas particulares", data: "2026-11-03", link: KB("reel", "DfSxBXOqMPW"), imagem: "imagens/ig-DfSxBXOqMPW.jpg" },
     { veiculo: "TV Globo · TV Anhanguera", titulo: "Brasil alcança maior número de empreendedores com CNPJ", data: "2026-10-27", link: KB("reel", "DfAjfhmKi78"), imagem: "imagens/ig-DfAjfhmKi78.jpg" },
     { veiculo: "SBT Interior SP", titulo: "Compras por impulso fazem parte da rotina e podem causar prejuízos", data: "2026-10-21", link: KB("reel", "DewqqcMxQOR"), imagem: "imagens/ig-DewqqcMxQOR.jpg" },
     { veiculo: "TV Globo · TV Anhanguera", titulo: "Aumento do consumo de sorvete no Brasil", data: "2026-10-19", link: KB("reel", "Der0ahSKhIG"), imagem: "imagens/ig-Der0ahSKhIG.jpg" },
@@ -118,6 +120,7 @@ window.PORTFOLIO = {
   ],
 
   radio: [
+    { veiculo: "Jovem Pan SC", titulo: "Brasileiros retornam do exterior por causa do alto custo de vida", data: "2026-11-18", link: KB("reel", "Df4wc1cRGvu"), imagem: "imagens/ig-Df4wc1cRGvu.jpg" },
     { veiculo: "Jovem Pan SC", titulo: "53% dos trabalhadores chegam ao fim do mês sem dinheiro na conta", data: "2026-10-20", link: KB("reel", "DeuH7INKrp6"), imagem: "imagens/ig-DeuH7INKrp6.jpg" },
     { veiculo: "CBN Belém", titulo: "53% dos trabalhadores terminam o mês sem dinheiro na conta", data: "2026-10-06", link: KB("reel", "DeJ-WJaxj59"), imagem: "imagens/ig-DeJ-WJaxj59.jpg" },
     { veiculo: "Rádio Record", titulo: "Impactos das apostas online nas finanças pessoais", data: "2026-09-25", link: KB("reel", "DdtycKQxTQ7"), imagem: "imagens/ig-DdtycKQxTQ7.jpg" },
@@ -128,6 +131,7 @@ window.PORTFOLIO = {
   ],
 
   portais: [
+    { veiculo: "Viva · Estadão", titulo: "Parar de fumar pode representar economia de até R$ 43 mil por ano", data: "2026-11-13", link: "https://viva.com.br/dinheiro/parar-de-fumar-pode-representar-economia-de-ate-r-43-mil-por-ano.html", imagem: "imagens/ig-DfsN2jUGls7.jpg" },
     { veiculo: "O Dia", titulo: "De viagens a eletrônicos: conheça tipos diferentes de consórcios", data: "2026-10-26", link: "https://odia.ig.com.br/economia/2026/10/7315222-de-viagens-a-eletronicos-conheca-tipos-diferentes-de-consorcios.html", imagem: "imagens/ig-De9-erHptQQ.jpg" },
     { veiculo: "O Dia", titulo: "Rio acumula obras paradas e projetos que nunca avançaram", data: "2026-09-06", link: "https://odia.ig.com.br/economia/2026/09/amp/7298526-rio-acumula-obras-paradas-e-projetos-que-nunca-avancaram.html", imagem: "imagens/ig-Dc8piRIlQ_l.jpg" },
     { veiculo: "g1", titulo: "Após recordes, bolsa entra em queda livre: por que o Ibovespa vive sua pior sequência desde 2023", data: "2026-08-19", link: "https://g1.globo.com/google/amp/economia/noticia/2026/08/19/apos-recordes-bolsa-entra-em-queda-livre-por-que-o-ibovespa-vive-sua-pior-sequencia-desde-2023.ghtml", imagem: "imagens/ig-DcbJp4MKn85.jpg" },
@@ -244,6 +248,6 @@ window.PORTFOLIO = {
     { ano: "2022", titulo: "Inglaterra", texto: "Inglês avançado (C1) no Bayswater College." },
     { ano: "2024", titulo: "Dados e negócios", texto: "Analista de negócios: KPIs comerciais e dashboards em Power BI." },
     { ano: "2025", titulo: "Economista e planejadora", texto: "Formada em Ciências Econômicas. Na W1 Consultoria, mais de 100 famílias atendidas e uma equipe de 6 pessoas." },
-    { ano: "2026", titulo: "Na mídia e no palco", texto: "Planejadora na Futuro Corp (parceira XP), destaque n'O Globo, mais de 30 entrevistas e palestras." },
+    { ano: "2026", titulo: "Na mídia e no palco", texto: "Planejadora na Futuro Corp (parceira XP), destaque n'O Globo, mais de 35 entrevistas e palestras." },
   ],
 };

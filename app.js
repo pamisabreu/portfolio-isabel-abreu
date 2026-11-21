@@ -305,7 +305,7 @@ function pdf() {
       .join("")}</div>
   `, "f-marinho"));
 
-  blocos(recentes(D.portais), 8).forEach((bl, i) => {
+  blocos(recentes(D.portais), 10).forEach((bl, i) => {
     pags.push(folha(`
       ${cab("Jornais e portais" + (i ? " · cont." : ""), "Entrevistas e matérias")}
       <div class="f-jornal">${bl
