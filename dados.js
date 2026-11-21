@@ -62,6 +62,12 @@ window.PORTFOLIO = {
 
   trajetoria: [
     {
+      cargo: "Sócia-fundadora",
+      empresa: "CAIS Consultoria e Gestão",
+      periodo: "2026 – atual",
+      texto: "Consultoria integrada de comunicação, gestão e finanças para empresas. Lidera a frente de gestão e finanças: organização financeira, precificação, planejamento e análise econômica.",
+    },
+    {
       cargo: "Planejadora Financeira",
       empresa: "Futuro Corp · franquia parceira da XP Investimentos",
       periodo: "2026 – atual",
@@ -248,6 +254,6 @@ window.PORTFOLIO = {
     { ano: "2022", titulo: "Inglaterra", texto: "Inglês avançado (C1) no Bayswater College." },
     { ano: "2024", titulo: "Dados e negócios", texto: "Analista de negócios: KPIs comerciais e dashboards em Power BI." },
     { ano: "2025", titulo: "Economista e planejadora", texto: "Formada em Ciências Econômicas. Na W1 Consultoria, mais de 100 famílias atendidas e uma equipe de 6 pessoas." },
-    { ano: "2026", titulo: "Na mídia e no palco", texto: "Planejadora na Futuro Corp (parceira XP), destaque n'O Globo, mais de 35 entrevistas e palestras." },
+    { ano: "2026", titulo: "Empresária, na mídia e no palco", texto: "Funda a CAIS Consultoria e Gestão, atua como planejadora na Futuro Corp (parceira XP) e é destaque n'O Globo, mais de 35 entrevistas e palestras." },
   ],
 };
