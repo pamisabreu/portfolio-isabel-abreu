@@ -30,7 +30,7 @@ em { font-style: italic; font-weight: 300; }
 /* ---------- menu ---------- */
 .nav { position: fixed; inset: 0 0 auto; z-index: 20; display: flex; align-items: center; gap: 24px; padding: 18px var(--lado); transition: background 0.3s, padding 0.3s, box-shadow 0.3s; }
 .nav.solida { background: rgba(246, 241, 234, 0.92); backdrop-filter: blur(12px); padding-block: 12px; box-shadow: 0 1px 0 var(--line); }
-.nav-marca { font-family: var(--serif); font-size: 20px; font-weight: 500; color: var(--navy); }
+.nav-marca { display: inline-flex; align-items: center; gap: 10px; font-family: var(--serif); font-size: 20px; font-weight: 500; color: var(--navy); }
 .nav-links { display: flex; gap: 22px; margin-left: auto; font-size: 14px; font-weight: 600; color: var(--navy); }
 .nav-links a { position: relative; }
 .nav-links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 1.5px; background: var(--gold); transform: scaleX(0); transition: transform 0.3s; }
@@ -296,3 +296,6 @@ em { font-style: italic; font-weight: 300; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }
 }
+
+.nav-simbolo { width: 46px; height: 46px; margin: -6px -4px -6px -8px; }
+.nav-marca em { font-style: italic; font-weight: 300; color: var(--terracotta); }

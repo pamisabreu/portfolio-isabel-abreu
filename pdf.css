@@ -165,3 +165,5 @@ em { font-style: italic; font-weight: 300; }
 .f-fim li { font-size: 13pt; line-height: 2; color: var(--cream); }
 .f-fim li::before { content: "— "; color: var(--gold); }
 .f-fim .atualizado { margin-top: 10mm; font-size: 7pt; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(246, 241, 234, 0.5); }
+
+.f-capa-simbolo { width: 22mm; height: 22mm; margin-bottom: 6mm; display: block; }

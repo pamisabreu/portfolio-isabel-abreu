@@ -33,7 +33,7 @@ const ESCOLAS = D.palestras.filter((p) => (p.publico || "").toLowerCase().includ
 // ============================================================
 function site() {
   const nav = `<nav class="nav">
-    <a href="#inicio" class="nav-marca">Isabel Abreu</a>
+    <a href="#inicio" class="nav-marca"><img src="imagens/simbolo.svg" alt="" class="nav-simbolo">Isabel <em>Abreu</em></a>
     <div class="nav-links">
       <a href="#sobre">Sobre</a><a href="#metodo">Método</a><a href="#midia">Na mídia</a><a href="#palestras">Palestras</a><a href="#podcast">Podcast</a><a href="#conteudo">Conteúdo</a><a href="#contato">Contato</a>
     </div>
@@ -242,6 +242,7 @@ function pdf() {
     <div class="f-capa-painel">
       <p class="f-vertical">Portfólio</p>
       <div class="f-capa-nome">
+        <img class="f-capa-simbolo" src="imagens/simbolo-claro.svg" alt="">
         <p class="eyebrow">${esc(P.titulo)}</p>
         <h1>Isabel<br><em>Abreu</em></h1>
       </div>
